@@ -1,0 +1,48 @@
+{
+ "summary": {
+  "settle": "2026-12-03",
+  "lines": 70,
+  "within_tol": 69,
+  "outside_tol": 1,
+  "ex_div_lines": 11,
+  "coupons_rounded_in_file": 26,
+  "total_mv": 4223031886.61,
+  "gilt_mv": 4217256705.68,
+  "cash_mv": 5775180.93,
+  "model_gilt_mv": 4217098046.93,
+  "model_vs_file_gilt_mv": 158658.75,
+  "model_vs_file_bps": 0.376,
+  "clean_total": 4185620716.86,
+  "accrued_total": 31477327.5,
+  "weighted_duration": 7.11,
+  "total_par": 5068522300.0,
+  "fund_net_assets_0412": 4247241937.0,
+  "explained_breaks": 1
+ },
+ "breaks": [
+  {
+   "maturity": "20320307",
+   "coupon_file": 4.63,
+   "coupon": 4.625,
+   "par": 36895000.0,
+   "price": 98.35,
+   "mv": 36850314.15,
+   "duration": 4.54,
+   "issue": "20260805",
+   "status": "cum",
+   "long_first": false,
+   "prev_cpn": "2026-09-07",
+   "next_cpn": "2027-03-07",
+   "xd": "2027-02-25",
+   "ai_model": 1.111533,
+   "ai_implied": 1.528884,
+   "diff_per100": 0.417351,
+   "mv_model": 36696332.66,
+   "mv_diff": 153981.49,
+   "within_tol": false,
+   "explanation": "Long first coupon (new issue): resolved when accrual starts at the issue date",
+   "ai_long_first": 1.526275,
+   "diff_long_first": 0.002609
+  }
+ ]
+}
